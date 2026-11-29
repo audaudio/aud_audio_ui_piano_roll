@@ -120,10 +120,10 @@ packages:
     dependency: transitive
     description:
       name: dna_gg
-      sha256: fe0e9f273b7fb3ff126f0ed0b285a2a24dd57756ec9d7d175761785aba283dae
+      sha256: "3ff6f312b1f7c67c16e3bff351f69c808ec3f518dc37de1c1512c696f617a48a"
       url: "https://pub.dev"
     source: hosted
-    version: "1.6.0"
+    version: "1.8.0"
   dna_github:
     dependency: transitive
     description:
